@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "home": "Home",
+    "signature": "Signature",
+    "menu": "Menu",
+    "contact": "Contact",
+    "config": "Config"
+  },
+  "hero": {
+    "badge": "Original taste since 2018",
+    "title": "Where Inspiration & True Taste Originate",
+    "titleAccent": "Inspiration",
+    "subtitle": "Each coffee bean at Antigravity Coffee is hand-selected and carefully roasted to preserve the purest flavor of the Central Highlands.",
+    "btnMenu": "Explore Menu",
+    "btnContact": "Hours & Contact",
+    "scroll": "Scroll Down"
+  },
+  "featured": {
+    "badge": "Taste Privilege",
+    "title": "Signature Items",
+    "subtitle": "Explore the most loved exclusive flavors at Antigravity Coffee.",
+    "viewDetail": "View Details"
+  },
+  "menu": {
+    "title": "Antigravity Menu",
+    "subtitle": "Delicious and full of flavor from high-quality clean ingredients.",
+    "searchPlaceholder": "Search drinks, food...",
+    "all": "All",
+    "detail": "Details",
+    "emptyTitle": "No Items Found",
+    "emptyDesc": "We couldn't find any drinks matching the keyword \"{{search}}\". Please try another keyword."
+  },
+  "card": {
+    "hot": "HOT",
+    "outOfStock": "Sold Out"
+  },
+  "modal": {
+    "category": "Category: {{category}}",
+    "retailPrice": "Retail Price",
+    "select": "Select Item",
+    "outOfStock": "Out of Stock",
+    "backLater": "See you later",
+    "addedAlert": "Added \"{{name}}\" to the demo cart!"
+  },
+  "settings": {
+    "title": "Google Sheet API Settings",
+    "label": "Google Spreadsheet ID",
+    "placeholder": "Enter your spreadsheet ID...",
+    "helpText": "The Spreadsheet ID is the unique string in your Google Sheet URL. The spreadsheet must be shared with the permission \"Anyone with the link can view\".",
+    "guideText": "Don't have a Google Sheet or don't know how to configure it? View the quick guide in docs/google_sheet_config.md in the project directory to create your own sheet.",
+    "defaultBtn": "Default",
+    "cancelBtn": "Close",
+    "saveBtn": "Save Settings"
+  },
+  "footer": {
+    "about": "The perfect meeting point for true coffee lovers. We are committed to providing a relaxing space alongside the highest quality roasted coffee beans.",
+    "contact": "Contact Info",
+    "hours": "Opening Hours",
+    "weekdays": "Monday - Friday:",
+    "weekends": "Saturday - Sunday:",
+    "notes": "*Dine-in & Takeaway",
+    "copyright": "© {{year}} Antigravity Coffee. Built on React & Tailwind base.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "banner": {
+    "warning": "The website is currently showing the default Mock Menu. Please click the \"Config\" button on the right to connect to your own Google Sheet!"
+  }
+}
